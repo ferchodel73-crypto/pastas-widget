@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'cl.pastas.widget'
+    compileSdk 35
+    defaultConfig { applicationId 'cl.pastas.widget'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    signingConfigs { pastas { storeFile file('pastas.keystore'); storePassword 'pastas123'; keyAlias 'pastas'; keyPassword 'pastas123' } }
+    buildTypes { release { signingConfig signingConfigs.pastas; minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false }
+}
