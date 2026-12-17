@@ -24,7 +24,7 @@ jobs:
           fi
       - name: Letra e icono
         run: |
-          mkdir -p src/main/assets
+          mkdir -p src/main/assets salida
           curl -fsSL -o src/main/assets/nunito.ttf "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
           curl -fsSL -o src/main/assets/OFL.txt https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/OFL.txt
           pip install --break-system-packages pillow; python3 iconos.py

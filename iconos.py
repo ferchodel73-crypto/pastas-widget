@@ -2,7 +2,7 @@
 import os, re
 from PIL import Image
 s = open("src/main/java/cl/pastas/widget/Arte.java", encoding="utf8").read()
-filas = re.findall(r'"([.A-Z]{12})"', s)
+filas = re.findall(r'"([.A-Z]{12})"', s.split("LETRAS")[0])
 col = dict(zip(re.search(r'LETRAS = "(\w+)"', s)[1], [c[2:] for c in re.search(r'COLOR = \{(.*?)\}', s)[1].replace("0x", "").split(", ")]))
 g = [f + f[::-1] for f in filas]
 assert len(g) == 29
