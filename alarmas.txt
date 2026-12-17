@@ -1,0 +1,21 @@
+    RTC_WAKEUP #30: Alarm{93bf8d1 type 0 origWhen 1797537600000 whenElapsed 57123011 cl.pastas.widget}
+      tag=*walarm*:cl.pastas.RECORDAR
+      type=RTC_WAKEUP origWhen=2026-12-17 20:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+15h50m0s998ms app_standby=-5s205ms device_idle=-- battery_saver=-5s205ms tare=-5s205ms
+      whenElapsed=+15h50m0s998ms maxWhenElapsed=+15h50m0s998ms
+      operation=PendingIntent{6fecf36: PendingIntentRecord{764de37 cl.pastas.widget broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED #31: Alarm{7318fa4 type 3 origWhen 62681977 whenElapsed 62681977 com.google.android.gms}
+      tag=*alarm*:com.google.android.location.ALARM_WAKEUP_DAILY_UPLOADER
+      type=ELAPSED origWhen=+17h22m39s964ms window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x0
+--
+    RTC #37: Alarm{5ea29d4 type 1 origWhen 1797552002000 whenElapsed 71525010 cl.pastas.widget}
+      tag=*alarm*:cl.pastas.MEDIANOCHE
+      type=RTC origWhen=2026-12-18 00:00:02.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+19h50m2s997ms app_standby=-5s205ms device_idle=-- battery_saver=-5s205ms tare=-5s205ms
+      whenElapsed=+19h50m2s997ms maxWhenElapsed=+19h50m2s997ms
+      operation=PendingIntent{b6a977d: PendingIntentRecord{e38c672 cl.pastas.widget broadcastIntent}}
+      idle-options=Bundle[{android.pendingIntent.backgroundActivityAllowed=false, android:broadcast.temporaryAppAllowlistReasonCode=302, android:broadcast.temporaryAppAllowlistDuration=10000, android:broadcast.temporaryAppAllowlistReason=, android:broadcast.temporaryAppAllowlistType=0, android:broadcast.flags=8}]
+    ELAPSED_WAKEUP #38: Alarm{8cf6ac3 type 2 origWhen 75638625 whenElapsed 75638625 com.google.android.networkstack}
+      tag=*walarm*:DhcpClient.wlan0.REBIND
+      type=ELAPSED_WAKEUP origWhen=+20h58m36s612ms window=0 exactAllowReason=listener repeatInterval=0 count=0 flags=0x9
